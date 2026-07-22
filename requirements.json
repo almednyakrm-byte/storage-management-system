@@ -1,0 +1,45 @@
+{
+  "project_name": "نظام إدارة المخازن",
+  "project_type": "inventory_management",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "المخازن",
+    "الإصنع",
+    "المبيعات"
+  ],
+  "pages": [
+    "dashboard",
+    "list_makhazn",
+    "create_makhazn",
+    "edit_makhazn",
+    "list_elsan3a",
+    "create_elsan3a",
+    "edit_elsan3a",
+    "list_mubayaa3at",
+    "create_mubayaa3at",
+    "edit_mubayaa3at",
+    "login",
+    "register"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "dashboard",
+      "list_makhazn",
+      "list_elsan3a",
+      "list_mubayaa3at"
+    ],
+    "admin": [
+      "dashboard",
+      "create_makhazn",
+      "edit_makhazn",
+      "create_elsan3a",
+      "edit_elsan3a",
+      "create_mubayaa3at",
+      "edit_mubayaa3at"
+    ]
+  }
+}
